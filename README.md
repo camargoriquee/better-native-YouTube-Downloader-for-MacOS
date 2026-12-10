@@ -1,7 +1,7 @@
 # Slidown
 
 <img alt="macOS" src="https://img.shields.io/badge/macOS-14%2B%20%7C%20Tahoe-blue">
-<img alt="Version" src="https://img.shields.io/badge/version-5.0.0-brightgreen">
+<img alt="Version" src="https://img.shields.io/badge/version-5.0.1-brightgreen">
 <img alt="No ads" src="https://img.shields.io/badge/ads-none-brightgreen">
 <img alt="Powered by" src="https://img.shields.io/badge/powered%20by-yt--dlp-red">
 
@@ -13,7 +13,14 @@
 
 Under the hood, Slidown wraps **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**, **FFmpeg**, and **Deno**, handling binaries, updates, queue management, audio tracks, and subtitles automatically.
 
-### What's new in 5.0.0
+### What's new in 5.0.1
+- **Critical audio fix:** fixed format-selector precedence so every video with audio always downloads and merges its real audio track (never mute video-only files)
+- **Real audio track identification:** detects which audio tracks actually exist per video (separate tracks, embedded muxed audio, or silent video), accurately separates original vs. YouTube AI-dubbed tracks, prefers clean non-DRC AAC, and never invents missing tracks or languages
+- **Verified & lossless multi-audio:** probes downloaded files with FFmpeg to verify audio presence, tags only real streams losslessly (`-c:a copy`), fixes QuickTime/Final Cut multi-track playback disposition, and fixes clip trimming SSL on macOS
+
+See full history in [CHANGELOG.md](CHANGELOG.md).
+
+### Highlights from 5.0.0
 - **Complete native redesign:** open canvas without sidebar clutter, floating paste capsule, direct Format / Audio / Subtitles recipe bar, real video thumbnails with integrated progress, and native macOS Settings (`⌘,`)
 - **Unified macOS app icon:** redesigned icon matching across Dock, Finder, and in-app views
 - **Flexible subtitles:** download video with embedded subtitles, separate `.srt` files, both, or **subtitles only** (skip video download), with language selection and auto-generated captions support
