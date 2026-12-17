@@ -17,7 +17,7 @@ Under the hood, Slidown wraps **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**, **
 - Visual polish and layout fixes across app windows and the mobile page
 - One-click Copy buttons for the Remote Access link and code
 - Editing for custom site profiles in Advanced settings
-- Cleaner defaults (Original audio, subtitles off) and stability & Time Machine fixes
+- Cleaner defaults (Original audio, subtitles off), general stability, and fixed an internal file permission that could stall macOS Time Machine backups
 
 See full history in [CHANGELOG.md](CHANGELOG.md).
 
