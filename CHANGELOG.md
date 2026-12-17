@@ -2,6 +2,14 @@
 
 All notable changes to **Slidown** are documented in this file.
 
+## [5.0.2] - 2026-12-17
+
+### Improved & Fixed
+- Visual polish and layout fixes across app windows and the mobile page
+- One-click Copy buttons for the Remote Access link and code
+- Editing for custom site profiles in Advanced settings
+- Cleaner defaults (Original audio, subtitles off) and stability & Time Machine fixes
+
 ## [5.0.1] - 2026-12-10
 
 ### Fixed
